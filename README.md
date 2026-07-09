@@ -1,7 +1,5 @@
 # 🌐 Saurabh Raj | Full Stack Developer Portfolio
 
-![Portfolio Preview](assets/portfolio-preview.png)
-
 A modern, responsive, and interactive developer portfolio website created to showcase my skills, projects, certifications, and development journey as a Computer Science Engineering student.
 
 This portfolio demonstrates my ability to design clean user interfaces, build responsive layouts, implement animations, and create professional web experiences using modern frontend technologies.

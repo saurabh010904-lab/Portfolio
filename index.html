@@ -1,145 +1,482 @@
+Got it. Here's your cleaned-up HTML — same content, just properly indented with the extra blank lines removed:
+
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<title>Saurabh | Portfolio</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saurabh Raj | Full Stack Developer Portfolio</title>
+    <meta name="description" content="Saurabh Raj - Full Stack Developer and Computer Science Engineering student building responsive and scalable web applications using modern technologies.">
+    <meta name="keywords" content="Saurabh Raj, Full Stack Developer, Web Developer, JavaScript, Node.js, Express.js, MongoDB, Portfolio">
+    <meta name="author" content="Saurabh Raj">
 
-<!-- Bootstrap -->
-<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Open Graph -->
+    <meta property="og:title" content="Saurabh Raj | Full Stack Developer">
+    <meta property="og:description" content="Explore my projects, skills, certifications and development journey.">
+    <meta property="og:type" content="website">
 
-<!-- AOS -->
-<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 
-<!-- Icons -->
-<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 
-<link rel="stylesheet" href="style.css">
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- AOS Animation -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
+    <!-- Scroll Progress -->
+    <div id="scroll-progress"></div>
 
-<!-- Scroll Progress -->
-<div id="scrollBar"></div>
-
-<!-- Custom Cursor -->
-<div class="cursor"></div>
-
-<!-- Particles -->
-<div id="particles-js"></div>
-
-<!-- Loader -->
-<div id="loader">
-  <h2>Loading Portfolio...</h2>
-  <div class="loader-bar"></div>
-</div>
-
-<!-- Navbar -->
-<nav class="navbar navbar-expand-lg navbar-dark fixed-top">
-  <div class="container">
-    <a class="navbar-brand fw-bold" href="#">Portfolio..</a>
-    <div class="ms-auto d-flex gap-4">
-      <a class="nav-link" href="#about">About</a>
-      <a class="nav-link" href="#skills">Skills</a>
-      <a class="nav-link" href="#projects">Projects</a>
-      <a class="nav-link" href="#contact">Contact</a>
+    <!-- Loader -->
+    <div id="loader">
+        <div class="loader-content">
+            <h2>Loading Portfolio...</h2>
+            <div class="loader-line"></div>
+        </div>
     </div>
-  </div>
-</nav>
 
-<!-- Hero -->
-<section class="hero">
-  <div class="container text-center">
-    <h1>Hi, I'm <span>Saurabh</span></h1>
-    <p>I'm a <span id="typing"></span></p>
+    <!-- Particle Background -->
+    <div id="particles-js"></div>
 
-    <a href="resume.pdf" download class="neon-btn mt-4">
-      Download Resume
-    </a>
-  </div>
-</section>
+    <!-- ================= NAVBAR ================= -->
+    <nav class="navbar navbar-expand-lg fixed-top custom-navbar">
+        <div class="container">
+            <a class="navbar-brand" href="#home">
+                <span class="gradient-text">Saurabh Raj</span>
+            </a>
 
-<!-- About -->
-<section id="about" class="section">
-  <div class="container">
-    <h2 data-aos="fade-right">About Me</h2>
-    <p data-aos="fade-left">
-      Full Stack Web developer & Poornima University student passionate about
-      building animated, user-friendly web experiences.
-    </p>
-  </div>
-</section>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
 
-<!-- Skills -->
-<section id="skills" class="section dark">
-  <div class="container">
-    <h2 class="text-center mb-5" data-aos="zoom-in">My Skills</h2>
-
-    <div class="row g-4">
-      <div class="col-md-3" data-aos="fade-up">
-        <div class="skill-box">
-          <i class="bi bi-filetype-html"></i>
-          <h5>HTML</h5>
+            <div class="collapse navbar-collapse" id="navbarMenu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#certifications">Certifications</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                    <li class="nav-item ms-lg-3">
+                        <a href="resume.pdf" class="resume-btn" download>
+                            <i class="bi bi-download"></i> Resume
+                        </a>
+                    </li>
+                </ul>
+            </div>
         </div>
-      </div>
+    </nav>
 
-      <div class="col-md-3" data-aos="fade-up">
-        <div class="skill-box">
-          <i class="bi bi-filetype-css"></i>
-          <h5>CSS</h5>
+    <!-- ================= HERO SECTION ================= -->
+    <section id="home" class="hero-section">
+        <div class="container">
+            <div class="row align-items-center min-vh-100">
+                <div class="col-lg-7" data-aos="fade-right">
+                    <span class="hero-tag">👋 Welcome to my portfolio</span>
+                    <h1 class="hero-title">
+                        Hi, I'm <br>
+                        <span class="gradient-text">Saurabh Raj</span>
+                    </h1>
+                    <h2 class="hero-role"><span id="typing-text"></span></h2>
+                    <p class="hero-description">
+                        Computer Science Engineering student and aspiring Full Stack Developer
+                        passionate about creating responsive, scalable and user-friendly
+                        web applications using modern technologies.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="resume.pdf" download class="primary-btn">
+                            <i class="bi bi-file-earmark-arrow-down"></i> Download Resume
+                        </a>
+                        <a href="#projects" class="secondary-btn">
+                            View Projects <i class="bi bi-arrow-right"></i>
+                        </a>
+                    </div>
+
+                    <div class="social-links">
+                        <a href="https://github.com/saurabh010904-lab" target="_blank"><i class="bi bi-github"></i></a>
+                        <a href="https://www.linkedin.com/in/saurabh-prajapat/" target="_blank"><i class="bi bi-linkedin"></i></a>
+                        <a href="mailto:Saurabh010904@gmail.com"><i class="bi bi-envelope"></i></a>
+                        <a href="https://wa.me/918863972170" target="_blank"><i class="bi bi-whatsapp"></i></a>
+                    </div>
+                </div>
+
+                <div class="col-lg-5" data-aos="fade-left">
+                    <div class="hero-card">
+                        <div class="code-circle"><i class="bi bi-code-slash"></i></div>
+                        <h3>Full Stack Developer</h3>
+                        <p>Building modern web experiences with clean code and creative solutions.</p>
+
+                        <div class="hero-stat-box">
+                            <div><h2>03+</h2><span>Projects</span></div>
+                            <div><h2>12+</h2><span>Technologies</span></div>
+                            <div><h2>06+</h2><span>Certifications</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </div>
-      </div>
+    </section>
 
-      <div class="col-md-3" data-aos="fade-up">
-        <div class="skill-box">
-          <i class="bi bi-filetype-js"></i>
-          <h5>JavaScript</h5>
+    <!-- ================= ABOUT SECTION ================= -->
+    <section id="about" class="section-padding">
+        <div class="container">
+            <div class="section-title" data-aos="fade-up">
+                <span>About Me</span>
+                <h2>Who I Am</h2>
+            </div>
+
+            <div class="row align-items-center">
+                <div class="col-lg-7" data-aos="fade-right">
+                    <p class="about-text">
+                        I am <strong>Saurabh Raj</strong>, a Computer Science Engineering student at
+                        <strong>Poornima University, Jaipur</strong>, passionate about building modern
+                        and responsive web applications.
+                    </p>
+                    <p class="about-text">
+                        I enjoy transforming ideas into real-world projects using frontend and
+                        backend technologies. I continuously improve my development skills through
+                        hands-on projects, certifications, and learning new technologies.
+                    </p>
+                    <p class="about-text">
+                        My goal is to become a skilled Software Engineer capable of creating
+                        scalable applications and solving real-world problems through technology.
+                    </p>
+                </div>
+
+                <div class="col-lg-5" data-aos="fade-left">
+                    <div class="info-card">
+                        <div class="info-item">
+                            <i class="bi bi-mortarboard-fill"></i>
+                            <div>
+                                <h5>Education</h5>
+                                <p>B.Tech Computer Science Engineering</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="bi bi-building"></i>
+                            <div>
+                                <h5>University</h5>
+                                <p>Poornima University, Jaipur</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="bi bi-code-square"></i>
+                            <div>
+                                <h5>Role</h5>
+                                <p>Full Stack Developer</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="bi bi-lightbulb-fill"></i>
+                            <div>
+                                <h5>Currently Learning</h5>
+                                <p>React.js & Backend Development</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </div>
-      </div>
+    </section>
 
-      <div class="col-md-3" data-aos="fade-up">
-        <div class="skill-box">
-          <i class="bi bi-bootstrap"></i>
-          <h5>Bootstrap</h5>
+    <!-- ================= SKILLS SECTION ================= -->
+    <section id="skills" class="section-padding">
+        <div class="container">
+            <div class="section-title" data-aos="fade-up">
+                <span>Skills</span>
+                <h2>My Technical Skills</h2>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-3" data-aos="zoom-in">
+                    <div class="skill-card">
+                        <i class="bi bi-window"></i>
+                        <h4>Frontend</h4>
+                        <ul>
+                            <li>HTML5</li>
+                            <li>CSS3</li>
+                            <li>JavaScript</li>
+                            <li>Bootstrap</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3" data-aos="zoom-in">
+                    <div class="skill-card">
+                        <i class="bi bi-server"></i>
+                        <h4>Backend</h4>
+                        <ul>
+                            <li>Node.js</li>
+                            <li>Express.js</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3" data-aos="zoom-in">
+                    <div class="skill-card">
+                        <i class="bi bi-database"></i>
+                        <h4>Database</h4>
+                        <ul>
+                            <li>MongoDB</li>
+                            <li>MySQL</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3" data-aos="zoom-in">
+                    <div class="skill-card">
+                        <i class="bi bi-tools"></i>
+                        <h4>Tools</h4>
+                        <ul>
+                            <li>Git</li>
+                            <li>GitHub</li>
+                            <li>VS Code</li>
+                            <li>Canva</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
         </div>
-      </div>
-    </div>
-  </div>
-</section>
+    </section>
 
-<!-- Projects -->
-<section id="projects" class="section">
-  <div class="container">
-    <h2 class="text-center mb-4" data-aos="fade-up">Projects</h2>
-    <div class="row">
-      <div class="col-md-4 project-card" data-aos="zoom-in">
-        <h4>Billing System</h4>
-        <p>Web-based billing application</p>
-      </div>
-      <div class="col-md-4 project-card" data-aos="zoom-in">
-        <h4>Portfolio Website</h4>
-        <p>Animated personal portfolio</p>
-      </div>
-    </div>
-  </div>
-</section>
+    <!-- ================= PROJECT SECTION ================= -->
+    <section id="projects" class="section-padding">
+        <div class="container">
+            <div class="section-title" data-aos="fade-up">
+                <span>Projects</span>
+                <h2>Featured Work</h2>
+            </div>
 
-<!-- Contact -->
-<section id="contact" class="section dark">
-  <div class="container text-center">
-    <h2 data-aos="fade-up">Get In Touch</h2>
-    <p class="mb-4">Let’s build something amazing together</p>
+            <div class="row g-4">
+                <!-- WanderLust -->
+                <div class="col-lg-4" data-aos="fade-up">
+                    <div class="project-card">
+                        <div class="project-icon"><i class="bi bi-globe"></i></div>
+                        <h3>WanderLust</h3>
+                        <p>A full-stack travel platform built using MVC architecture with authentication, database management and modern backend technologies.</p>
+                        <div class="tech-stack">
+                            <span>Node.js</span>
+                            <span>Express</span>
+                            <span>MongoDB</span>
+                            <span>EJS</span>
+                            <span>Cloudinary</span>
+                        </div>
+                        <div class="project-buttons">
+                            <a href="https://wanderlust-dhw7.onrender.com" class="project-btn">Live Demo</a>
+                           <a href="https://github.com/saurabh010904-lab/wanderlust"target="_blank"class="project-btn">GitHub</a>
+                        </div>
+                    </div>
+                </div>
 
-    <a href="mailto:saurabh@email.com" class="neon-btn">
-      Contact Me
-    </a>
-  </div>
-</section>
+                <!-- Spotify Clone -->
+                <div class="col-lg-4" data-aos="fade-up">
+                    <div class="project-card">
+                        <div class="project-icon"><i class="bi bi-music-note-beamed"></i></div>
+                        <h3>Spotify Clone</h3>
+                        <p>Responsive music streaming interface created using HTML, CSS and modern frontend design practices.</p>
+                        <div class="tech-stack">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+                        <div class="project-buttons">
+                            <a href="#" class="project-btn">Live Demo</a>
+                            <a href="https://github.com/saurabh010904-lab/spotify-clone"target="_blank"class="project-btn">GitHub</a>
+                        </div>
+                    </div>
+                </div>
 
-<!-- Scripts -->
-<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-<script src="script.js"></script>
+                <!-- Portfolio -->
+                <div class="col-lg-4" data-aos="fade-up">
+                    <div class="project-card">
+                        <div class="project-icon"><i class="bi bi-person-workspace"></i></div>
+                        <h3>Portfolio Website</h3>
+                        <p>Modern developer portfolio designed with responsive layouts, animations and professional UI/UX.</p>
+                        <div class="tech-stack">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                            <span>Bootstrap</span>
+                        </div>
+                        <div class="project-buttons">
+                            <a href="#" class="project-btn">Live Demo</a>
+                            <a href="https://github.com/saurabh010904-lab/portfolio"target="_blank"class="project-btn">GitHub</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
 
+    <!-- ================= EDUCATION SECTION ================= -->
+    <section id="education" class="section-padding">
+        <div class="container">
+            <div class="section-title">
+                <span>Education</span>
+                <h2>Academic Journey</h2>
+            </div>
+
+            <div class="timeline-card">
+                <h3>Poornima University, Jaipur</h3>
+                <h5>Bachelor of Technology - Computer Science Engineering</h5>
+                <p>2024 - Present</p>
+                <span>Currently pursuing B.Tech in Computer Science Engineering</span>
+            </div>
+
+            <div class="timeline-card mt-4">
+                <h3>SNS College, Motihari, Bihar</h3>
+                <h5>Senior Secondary (Class XII)</h5>
+                <p>2022 - 2024</p>
+                <span>Higher Secondary Education</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= CERTIFICATIONS ================= -->
+    <section id="certifications" class="section-padding">
+        <div class="container">
+            <div class="section-title">
+                <span>Certifications</span>
+                <h2>Professional Certificates</h2>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                    <div class="certificate-card">
+                        <i class="bi bi-award-fill"></i>
+                        <h4>Oracle University</h4>
+                        <p>Certificate of Recognition</p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="certificate-card">
+                        <i class="bi bi-palette-fill"></i>
+                        <h4>Lloyds Banking Group</h4>
+                        <p>UX Design Certification (Basic & Advanced)</p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="certificate-card">
+                        <i class="bi bi-mic-fill"></i>
+                        <h4>NPTEL</h4>
+                        <p>Presentation Skills Certification</p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="certificate-card">
+                        <i class="bi bi-database-fill"></i>
+                        <h4>MongoDB</h4>
+                        <p>Database Fundamentals for Students</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= WHY HIRE ME ================= -->
+    <section id="why-me" class="section-padding">
+        <div class="container">
+            <div class="section-title" data-aos="fade-up">
+                <span>Why Hire Me</span>
+                <h2>What I Bring</h2>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-md-4" data-aos="zoom-in">
+                    <div class="feature-card">
+                        <i class="bi bi-rocket-takeoff-fill"></i>
+                        <h3>Fast Learner</h3>
+                        <p>Always exploring new technologies and improving my development skills through continuous learning and practical projects.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-4" data-aos="zoom-in">
+                    <div class="feature-card">
+                        <i class="bi bi-code-slash"></i>
+                        <h3>Full Stack Development</h3>
+                        <p>Building responsive frontend interfaces and scalable backend applications using modern web technologies.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-4" data-aos="zoom-in">
+                    <div class="feature-card">
+                        <i class="bi bi-people-fill"></i>
+                        <h3>Team Player</h3>
+                        <p>Enjoy collaborating with others, sharing ideas and contributing towards successful project outcomes.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= CONTACT SECTION ================= -->
+    <section id="contact" class="section-padding contact-section">
+        <div class="container">
+            <div class="section-title" data-aos="fade-up">
+                <span>Contact</span>
+                <h2>Let's Connect</h2>
+            </div>
+
+            <div class="row justify-content-center">
+                <div class="col-lg-8" data-aos="fade-up">
+                    <div class="contact-card">
+                        <p>I'm open to internship opportunities, collaborations and exciting development projects.</p>
+
+                        <div class="contact-links">
+                            <a href="mailto:Saurabh010904@gmail.com"><i class="bi bi-envelope-fill"></i> Email</a>
+                            <a href="https://github.com/saurabh010904-lab" target="_blank"><i class="bi bi-github"></i> GitHub</a>
+                            <a href="https://www.linkedin.com/in/saurabh-prajapat/" target="_blank"><i class="bi bi-linkedin"></i> LinkedIn</a>
+                            <a href="https://wa.me/918863972170" target="_blank"><i class="bi bi-whatsapp"></i> WhatsApp</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="footer">
+        <div class="container text-center">
+            <h3>Saurabh Raj</h3>
+            <p>Designed & Developed with passion 💙</p>
+
+            <div class="footer-social">
+                <a href="https://github.com/saurabh010904-lab" target="_blank"><i class="bi bi-github"></i></a>
+                <a href="https://www.linkedin.com/in/saurabh-prajapat/" target="_blank"><i class="bi bi-linkedin"></i></a>
+            </div>
+
+            <p class="copyright">© 2026 Saurabh Raj. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- ================= BACK TO TOP ================= -->
+    <button id="backToTop"><i class="bi bi-arrow-up"></i></button>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- AOS Animation -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <!-- Particles -->
+    <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
 </body>
 </html>
